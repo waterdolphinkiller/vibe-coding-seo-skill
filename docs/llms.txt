@@ -1,0 +1,16 @@
+# Vibe Coding SEO Skill
+
+> Open-source SEO audit CLI, auto-fixer, and zero-install copy-paste prompt toolkit for Lovable, Bolt.new, v0, Replit, Cursor, and Windsurf apps.
+
+## Key Links
+
+- [Interactive Prompt Generator & Guide](https://waterdolphinkiller.github.io/vibe-coding-seo-skill/)
+- [GitHub Repository](https://github.com/waterdolphinkiller/vibe-coding-seo-skill)
+- [Sitemap](https://waterdolphinkiller.github.io/vibe-coding-seo-skill/sitemap.xml)
+
+## Capabilities
+
+- 18-check technical SEO and AI search visibility (GEO/AEO) audit for Vite/React SPAs, Next.js App Router, and TanStack Start SSR.
+- Live crawler probe comparing Browser, Googlebot, GPTBot, and Twitterbot HTML responses.
+- Deterministic auto-fix for robots.txt, sitemap.xml, llms.txt, SPA _redirects fallback, canonical tags, Open Graph metadata, and WebSite JSON-LD.
+- Zero-install copy-paste SEO prompts for Lovable, Bolt.new, v0, and Cursor that preserve visual design.
